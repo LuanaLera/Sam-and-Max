@@ -1,165 +1,223 @@
 body {
-    background-color: #f2d6bd;
+    background-image: url("../img/Textura\ de\ cartón\ kraft\ beige.png");
     font-family: 'Bangers', sans-serif;
     margin: 0%;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 header {
     background-color: #110D17;
     display: flex;
     align-items: center;
+    justify-content: space-between;
+
 }
 
 .logo {
+    width: 55px;
     margin: 1%;
     margin-left: 4%;
-    width: 5%;
+    position: absolute;
+    position: sticky;
+
 }
 
 .linksheader {
-    margin-left: auto;
-    margin-right: 4%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 40px;
+
 }
 
-header a {
-    border: 9px #110D17;
-    border-radius: 40px;
-    background-color:#FDC325;
-    padding: 12px;
-    text-decoration: none;
+.linksheader a {
+    color: #FFC501;
+    font-size: xx-large;
+}
+
+
+.linksheader .contacto {
+    background-color: #FFC501;
     color: #110D17;
-    font-size: 24px;
-
+    padding: 40px 30px;
 }
-.Inicio{
-     margin: 0, 20%;
-   
+
+
+.imginicio img{
+    display: block;
+}
+
+.Inicio {
     font-size: 30PX;
-    padding-top: 10px;
-    padding-bottom: 20px;
+    padding-top: 15px;
+    padding-bottom: 40px;
     background-color: #110D17;
     align-content: center;
+    position: relative;
+    margin-top: 0%;
+    background-image: url(../img/Marco\ cómic\ de\ preguntas\ y\ exclamaciones.png);
+    background-size: cover;
+
 }
 
 .Inicio H1 {
-     width: fit-content;
+    width: fit-content;
     margin: 0 auto;
-    padding: 35px 25px;
-    color: #FDC325;
-    letter-spacing: 2px;
-    font-style: bolder;
-     text-decoration: underline;
+    padding: 5px 0 60px 0px;
+    color: #FFC501;
+    letter-spacing: 4px;
+    font-weight: bolder;
+    font-size: 240%;
 }
 
-.texto, .vidtexto {
-    margin: 1%;
+
+.imgdeco {
+    position: absolute;
+    width: 30%;
+    height: auto;
+    right: -70px;
+    bottom: -130%;
+}
+
+.inicioimg {
+    position: absolute;
+    width: 42%;
+    height: auto;
+    display: flex;
+    top: 15%;
+    justify-self: center;
+
+}
+
+.texto {
+    margin: 2%;
+    margin-top: 7%;
     border: 10px, solid, #110D17;
-    padding: 2%;
+    padding: 3%;
+    padding-right: 15%;
     border-radius: 30px;
     color: #110D17;
     font-weight: 100;
     background-color: #faf4e4;
     letter-spacing: 1px;
-    
+    position: relative;
+
 }
 
-.tabla, .catalogovid{
+.video {
     display: flex;
-    justify-content: space-evenly;
-    flex-wrap: wrap;
-    text-align: center;
+    justify-content: center
 }
 
-.secciones{
-    width: 40%;
-    padding: 2%;
+.video iframe {
     display: flex;
-    justify-content: center;
-    text-align: center;
-    
+    border: 20px solid #110D17;
+    width: 50%;
 }
 
-.imgjuego, .imgcomics, .imgilustra {
-    width: 150px;
-    height: 200px;
-    border: 10px;
-    border: 6px dashed #110D17;
-    border-radius: 10px;
+.tabla,
+.catalogovid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 4%;
 }
 
-.titulo, .titulovid{
-    color: #FDC325;
- background-color: #110D17;
- padding: 15px;
- font-size: xx-large;
- border-radius: 40px;
-}
-
-.subseccion{
-    background-color: #dbc1a9;
-    border-radius: 10px;
-    font-size: x-large;
+.secciones {
+    display: flex;
     align-items: center;
-    padding: 20px;  
-
-}
-
-.subseccion p{
-  padding-top: 20px;
-}
-
-footer, footer h2 {
-    color: #FDC325;
-    background-color: #110D17;
-    margin: 0%;
-    padding: 1%;
-
-}
-
-.contfinal{
-   display: flex;
-   align-items: center;
-   text-align: center;
-   margin-left: 20px;
-}
-
-/* Pagina "Videojuegos" desde acá*/
-
-.presentacionvid{
-    margin-top: 10px;
-    margin-bottom: 10px;
-    display: flex;
-    justify-content: space-evenly;
-
-}
-
-.imgsvid {
-border: 10px, solid #110D17;
-border-radius: 35px;
-
- }
-
-.catalogovid{
-    display: flex;
-    justify-content: space-evenly;
-}
-
-.vid,.vid h2{
-    padding: 2%;
-    display: flex;
-    justify-content: center;
-    text-align: justify;
-    font-size: larger;
- 
-}
-
-.subvid{
-    background-color: #dbc1a9;
-}
-
-.vidimg{
-  border: 6px dashed #110D17;
+    gap: 15px;
+    background-color: #faf4e4ef;
+    padding: 4%;
     border-radius: 10px;
 }
 
+.secciones:last-child {
+    grid-column: span 2;
+    width: 40%;
+    justify-self: center;
+}
 
+.imgjuego,
+.imgcomics,
+.imgilustra {
+    width: 180px;
+    height: 250px;
+    border: 10px;
+    object-fit: cover;
+    border: 10px solid #110D17;
+    
+}
+
+.titulo,
+.titulovid {
+    color: #FFC501;
+    padding: 10%;
+    background-color: #110D17;
+    font-size: xx-large;
+    margin: 0;
+    align-self: stretch;
+
+}
+
+.subseccion {
+    display: flex;
+    text-align: center;
+    font-size: x-large;
+     flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.mas,
+.linkcontacto {
+    color: #110D17;
+    background-color: #FFC501;
+    border: 5px solid #110D17;
+    border-radius: 40px;
+    padding: 10px 40px;
+    text-decoration: none;
+    font-size: xx-large;
+}
+
+.contacto {
+    width: auto;
+    background-color: #fffff4be;
+    margin: 0%;
+    display: flex;
+    padding: 5%;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.imgconsulta {
+    width: 25%;
+    background-color: #445aa1;
+    border-radius: 50%;
+    border: 10px solid #110D17;
+
+}
+
+.consultas {
+    width: 65%;
+    display: flex;
+    font-size: xx-large;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+footer,
+.contfinal {
+    color: #FFC501;
+    background-color: #110D17;
+    align-items: center;
+    display: flex;
+    padding-top: 1%;
+    justify-content: center;
+    gap: 50px;
+}
