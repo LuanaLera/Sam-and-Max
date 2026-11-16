@@ -1,0 +1,146 @@
+body{
+    background-image: url("../img/fondoimg4.jpg");
+    background-repeat: repeat;
+    background-image: cover;
+}
+
+.textosaga {
+    border: 10px, solid, #110D17;
+    border-radius:  0 0 50% 50% / 0 0 70% 70%;
+    padding-bottom: 2%;
+    width: 100%;
+    color: #110D17;
+     font-size: x-large;
+    background-color: #faffef;
+    letter-spacing: 1px;
+  justify-content: center;
+  justify-self: center;
+  justify-items: center;
+   
+}
+
+.textosaga img {
+    display: flex;
+    margin: auto; 
+    width: 45%;  
+}
+
+.textosaga h1{
+   display: flex;
+    justify-content: center;
+    justify-self: center;
+    margin-top: -5%;
+}
+
+.presentacionvid{
+   padding-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+   
+
+}
+
+.imgsvid {
+    transition: transform 0.3s ease;
+}
+
+.imgsvid:hover {
+    transform: scale(1.05);
+}
+
+.marco{
+    padding: 10px 40px 10px 40px;
+    border-radius: 50px;
+    color: #110D17;
+    font-weight: 100;
+    background-color: #FFC501;
+    letter-spacing: 1px;  
+    display: flex;
+    position: absolute;
+    border: 8px, solid, #110D17;
+    top: 990px;
+    
+}
+.vidtexto{
+    margin: 2%;
+    margin-top: 4%;
+    border: 10px, solid, #110D17;
+    padding: 30px;
+    border-radius: 30px;
+    color: #110D17;
+    font-weight: 150px;
+    background-color: #faf4e4;
+    letter-spacing: 1px;
+  
+}
+
+
+
+.imgsvid {
+ width: 350px;
+ }
+
+.catalogovid{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.vid,.vid h2{
+    padding: 2%;
+    display: flex;
+    justify-content: center;
+    text-align: justify;
+    font-size: larger;
+ 
+}
+
+.subvid{
+    background-color: #dbc1a9;
+}
+
+.vidimg{
+  border: 6px dashed #110D17;
+    border-radius: 10px;
+}
+
+
+.presentacionvid{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.imgsvid {
+border: 10px, solid #110D17;
+border-radius: 35px;
+
+ }
+
+.catalogovid{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.vid,.vid h2{
+    padding: 2%;
+    display: flex;
+    justify-content: center;
+    text-align: justify;
+    font-size: larger;
+ 
+}
+
+.subvid{
+    background-color: #dbc1a9;
+}
+
+.vidimg{
+  border: 6px dashed #110D17;
+    border-radius: 10px;
+}
+
+
+
+

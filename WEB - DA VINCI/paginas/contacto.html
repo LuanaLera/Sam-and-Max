@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+
+    <link rel="stylesheet" href="../style/global.css">
+    <link rel="stylesheet" href="../style/videojuegos.css">
+    <link rel=info href="../index.html">
+    <link rel="stylesheet" href="./informacion.html">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Bebas+Neue&family=Cossette+Titre:wght@400;700&display=swap"
+        rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <header>
+    
+    <img class="logo" src="../img/img6.png" alt="logo">
+
+        <section class="linksheader">
+            <a href="../index.html#contenido">Contenido</a>
+            <a href="../index.html#informacion">Informacion</a>
+            <a class="contacto" href="contacto.html">Contacto</a>
+        </section>
+
+
+    </header>
+    <main>
+        <fieldset>
+            
+        </fieldset>
+        <form action="confirmacion.html">
+            <label>
+                Nombre:
+                <input type="chico" autocomplete="off" autofocus name="usuario" id="user">
+            </label>
+            <label for="pass">
+                Contraseña:
+                <input type="password" minlength="6" required name="pass" id="pass">
+            </label>
+            <input type="color" name="color">
+            <input type="number" placeholder="Número" name="numero" min="0" id="">
+            <input type="email" required placeholder="Mail" name="correo" id="">
+            <textarea name="mensaje" id=""></textarea>
+
+
+            <select name="" id="">
+                <option selected disabled>Eliga un gusto de helado</option>
+                <option value=""> Chocolate </option>
+                <option value="pistacho"> Pistacho</option>
+                <option value="frutosdelbosque"> Frutos del bosque</option>
+            </select>
+            <label> desea recibir informacion?
+                <input type="checkbox" checked name="Recibir informacion">
+            </label>
+
+            <label>
+                Gustos de gaseosas?
+                
+            </label>
+            <label>
+                Naranja
+                <input type="radio" name="gaseosa" id="">
+                Pomelo
+                <input type="radio" name="gaseosa" id="">
+                Manzana
+                <input type="radio" name="gaseosa" id="">
+            </label>
+
+            <input type="submit" value="ENVIO">
+            <button type="submit">
+                CARGAR
+            </button>
+
+        </form>
+    </main>
+
+</body>
+
+</html>
