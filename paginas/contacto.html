@@ -7,7 +7,7 @@
     <title>Contacto</title>
 
     <link rel="stylesheet" href="../style/global.css">
-    <link rel="stylesheet" href="../style/videojuegos.css">
+    <link rel="stylesheet" href="../style/formulario.css">
     <link rel=info href="../index.html">
     <link rel="stylesheet" href="./informacion.html">
     <link
@@ -20,8 +20,8 @@
 <body>
 
     <header>
-    
-    <img class="logo" src="../img/img6.png" alt="logo">
+
+        <a class="logo" href="../index.html"> <img class="logo" src="../img/img6.png" width="100%" alt="principal"></a>         
 
         <section class="linksheader">
             <a href="../index.html#contenido">Contenido</a>
@@ -31,54 +31,47 @@
 
 
     </header>
+
     <main>
-        <fieldset>
-            
-        </fieldset>
-        <form action="confirmacion.html">
-            <label>
-                Nombre:
-                <input type="chico" autocomplete="off" autofocus name="usuario" id="user">
-            </label>
-            <label for="pass">
-                Contraseña:
-                <input type="password" minlength="6" required name="pass" id="pass">
-            </label>
-            <input type="color" name="color">
-            <input type="number" placeholder="Número" name="numero" min="0" id="">
-            <input type="email" required placeholder="Mail" name="correo" id="">
-            <textarea name="mensaje" id=""></textarea>
+
+<H1 class="Consultas">Consultas</H1>
+
+        <section class="consulta">
+
+           
+
+            <p>Para contactarte con nosotros completa el siguiente formulario!</p>
+
+            <article class="formulario">
+                 <img src="../img/consulta.png" alt="consultaimg">
+                </fieldset>
+                <form action="confirmacion.html">
+                    <label>
+                        Nombre:
+                        <input type="text" autocomplete="off" autofocus name="usuario" id="user">
+                    </label>
+
+                    <input type="number" placeholder="Número" name="numero" min="0" id="">
+                    <input type="email" required placeholder="Mail" name="correo" id="">
+                    <input type="email" required placeholder="Confirmar Mail" name="correo" id="">
+
+                    <textarea name="mensaje" placeholder="Deja tu mensaje acá" id=""></textarea>
 
 
-            <select name="" id="">
-                <option selected disabled>Eliga un gusto de helado</option>
-                <option value=""> Chocolate </option>
-                <option value="pistacho"> Pistacho</option>
-                <option value="frutosdelbosque"> Frutos del bosque</option>
-            </select>
-            <label> desea recibir informacion?
-                <input type="checkbox" checked name="Recibir informacion">
-            </label>
+                    <label> Desea recibir noticias de la web?
+                        <input type="checkbox" checked name="Recibir informacion">
+                    </label>
 
-            <label>
-                Gustos de gaseosas?
-                
-            </label>
-            <label>
-                Naranja
-                <input type="radio" name="gaseosa" id="">
-                Pomelo
-                <input type="radio" name="gaseosa" id="">
-                Manzana
-                <input type="radio" name="gaseosa" id="">
-            </label>
+                    <input type="submit" value="ENVIO">
 
-            <input type="submit" value="ENVIO">
-            <button type="submit">
-                CARGAR
-            </button>
+                </form>
+                </fieldset>
+            </article>
 
-        </form>
+
+
+        </section>
+
     </main>
 
 </body>

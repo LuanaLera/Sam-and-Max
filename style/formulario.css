@@ -1,0 +1,29 @@
+body{
+    background-image: url(../img/fondoimg4.jpg);
+}
+
+.Consultas{
+  padding: 10px 50px 10px 50px;
+    border-radius: 50px;
+    color: #110D17;
+    font-weight: 100;
+    background-color: #FFC501;
+    letter-spacing: 1px;  
+    display: flex;
+    width: auto;
+    border: 8px, solid, #110D17;
+    top: 120px;
+}
+
+.consulta{
+    background-color: #faf4e4ef;
+    margin: 4%;
+    border: 20px solid #110D17;
+    border-radius: 70px;
+    display: flex;
+    margin-top: 4%;
+    padding: 30px;
+    color: #110D17;
+    background-color: #faf4e4;
+}
+
