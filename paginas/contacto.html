@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -21,11 +21,11 @@
 
     <header>
 
-        <a class="logo" href="../index.html"> <img class="logo" src="../img/img6.png" width="100%" alt="principal"></a>         
+        <a class="logo" href="../index.html"> <img class="logo" src="../img/img6.png" width="100%" alt="principal"></a>
 
         <section class="linksheader">
             <a href="../index.html#contenido">Contenido</a>
-            <a href="../index.html#informacion">Informacion</a>
+            <a href="../paginas/informacion.html">Informacion</a>
             <a class="contacto" href="contacto.html">Contacto</a>
         </section>
 
@@ -34,21 +34,23 @@
 
     <main>
 
-<H1 class="Consultas">Consultas</H1>
-
         <section class="consulta">
 
-           
+            <H1 class="Consultas">Consultas</H1>
 
-            <p>Para contactarte con nosotros completa el siguiente formulario!</p>
 
-            <article class="formulario">
-                 <img src="../img/consulta.png" alt="consultaimg">
-                </fieldset>
+
+            <section class="formulario">
+
+                <article class="imgformulario">
+                    <img class="imgformu" src="../img/consulta.png" alt="consultaimg">
+                </article>
+
                 <form action="confirmacion.html">
-                    <label>
-                        Nombre:
-                        <input type="text" autocomplete="off" autofocus name="usuario" id="user">
+                    <label class="nombreyapellido">
+                        
+                        <input type="text" autocomplete="off" placeholder="Nombre" autofocus name="usuario" id="user">
+                         <input type="text" placeholder="Apellido" name="apellido" required>
                     </label>
 
                     <input type="number" placeholder="Número" name="numero" min="0" id="">
@@ -65,8 +67,8 @@
                     <input type="submit" value="ENVIO">
 
                 </form>
-                </fieldset>
-            </article>
+
+            </section>
 
 
 

@@ -1,0 +1,126 @@
+.InicioIlustra {
+    padding: 30px;
+    align-items: center;
+}
+
+.tituloilustra {
+    background-image: linear-gradient(rgba(248, 250, 243, 0.76), rgba(246, 248, 242, 0.671)),url(../img/bordeimg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 10px, solid, #110D17;
+    border-radius: 0 0 50% 50% / 0 0 70% 70%;
+    padding-bottom: 2%;
+    width: 100%;
+    color: #110D17;
+    font-size: 40px;
+    background-color: #faffef;
+    letter-spacing: 1px;
+    justify-content: center;
+    justify-self: center;
+    justify-items: center;
+}
+
+
+.tituloilustra img {
+    display: flex;
+    width: 45%;
+    margin-top: -85px;
+}
+
+.tituloilustra h1 {
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    margin-top: 40px;
+}
+
+.video {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.textofinal h2 {
+   background: linear-gradient(to left, transparent, #1a66a3 40%);
+   color: #110D17;
+    padding: 20px;
+    text-decoration: none;
+    font-size: 55px;
+   
+    
+}
+
+.textofinal {
+    
+    margin: 0px 55px;
+    padding-bottom: 15px;
+    background-color: #faffefe5;
+    border-radius: 20px;
+    letter-spacing: 1.5px;
+    font-size: x-large;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 10px 25px rgba(14, 14, 13, 0.35)
+
+}
+
+.textoinfo {
+    padding: 0px 30px;
+    text-align: center;
+    font-size: x-large;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    color: #110D17;
+}
+
+.textoinfo img{
+ border: 5px solid #110D17;
+}
+
+.muestraimagenes {
+    margin: 10px;
+    width: 95%;
+    display: flex;
+    grid-template-columns: 1fr;
+    align-content: center;
+    justify-content: space-evenly;
+    padding: 40px 0px;
+    box-shadow: 0px 10px 25px rgba(14, 14, 13, 0.35)
+}
+
+.muestraimagenes img {
+    width: 20%;
+    height: 350px;
+     object-fit: cover;
+     border: 5px solid #faffef;
+   
+}
+
+.muestraimagenes img:nth-child(2),
+.muestraimagenes img:nth-child(4) {
+    margin-top: 80px;
+}
+
+.muestraimagenes img:nth-child(1),
+.muestraimagenes img:nth-child(3) {
+    margin-bottom: 80px;
+}
+
+.muestraimagenes img:nth-child(1) {
+    transform: rotate(-5deg);
+}
+
+.muestraimagenes img:nth-child(2) {
+    transform: rotate(5deg);
+}
+
+.muestraimagenes img:nth-child(3) {
+    transform: rotate(-5deg);
+}
+
+.muestraimagenes img:nth-child(4) {
+    transform: rotate(5deg);
+}
+

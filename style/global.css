@@ -58,6 +58,7 @@ header {
     margin-top: 0%;
     background-image: url(../img/Marco\ cómic\ de\ preguntas\ y\ exclamaciones.png);
     background-size: cover;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.35);
 
 }
 
@@ -87,6 +88,7 @@ header {
     display: flex;
     top: 15%;
     justify-self: center;
+    
 
 }
 
@@ -116,12 +118,12 @@ header {
     width: 50%;
 }
 
-.tabla,
-.catalogovid {
+.tabla {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 30px;
     padding: 4%;
+    
 }
 
 .secciones {
@@ -131,6 +133,7 @@ header {
     background-color: #faf4e4ef;
     padding: 4%;
     border-radius: 10px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.35);
 }
 
 .secciones:last-child {
@@ -150,8 +153,7 @@ header {
     
 }
 
-.titulo,
-.titulovid {
+.titulo {
     color: #FFC501;
     padding: 10%;
     background-color: #110D17;
@@ -197,7 +199,7 @@ header {
     background-color: #445aa1;
     border-radius: 50%;
     border: 10px solid #110D17;
-
+ box-shadow: 0px 10px 25px rgba(110, 110, 110, 0.705);
 }
 
 .consultas {
@@ -209,6 +211,8 @@ header {
     justify-content: center;
     text-align: center;
     letter-spacing: 2px;
+   
+   
 }
 
 footer,
